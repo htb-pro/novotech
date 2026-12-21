@@ -1,5 +1,5 @@
 // 1. Déclaration des variables globales (en haut)
-const contact_email = "easyinviterdc@gmail.com";
+const contact_email = "contact@novotech.it.com";
 const companyEmail = contact_email;
 address_el = " Lubumbashi, Haut-Katanga, RDC"
 
